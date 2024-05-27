@@ -1,4 +1,4 @@
-Welcome to the API documentation for the Marhaba Delivery Service project. This document provides a comprehensive guide to the API endpoints and how to interact with them. Please follow the guidelines below to make the most of this documentation.
+Welcome to the API documentation for the Zonebnb project. This document provides a comprehensive guide to the API endpoints and how to interact with them. Please follow the guidelines below to make the most of this documentation.
 
 ## Authentication
 
