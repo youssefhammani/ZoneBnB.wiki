@@ -29,15 +29,6 @@ This API requires user authentication via JSON Web Tokens (JWT). To access prote
 | PATCH  | `/api/user/:id/assign_role`  | Assign role to an existing user   | - Role details         | - Updated user profile with role | ***Admin***    |
 | PATCH  | `/api/user/:id/revoke_role`  | Revoke role from an existing user | - None                 | - Updated user profile           | ***Admin***    |
 
-#### ***Roles :***
-
-| Method | Endpoint                | Description                   | Request Body           | Response                        | Access Control |
-| ------ | ----------------------- | ----------------------------- | ---------------------- | ------------------------------- | -------------- |
-| GET    | `/api/roles`            | Get all roles                 | - None                 | - List of roles                 | ***Private***  |
-| GET    | `/api/role/:id`         | Get specific role by ID       | - None                 | - Role details by ID            | ***Private***  |
-| POST   | `/api/role`             | Add new role                  | - Role details         | - Created role details          | ***Admin***    |
-| PATCH  | `/api/role/:id/edit`    | Edit name of an existing role | - Updated role details | - Updated role details          | ***Admin***    |
-| DELETE | `/api/role/:id/remove`  | Remove an existing role       | - None                 | - Deletion confirmation message | ***Admin***    |
 
 
 ## Error Handling
